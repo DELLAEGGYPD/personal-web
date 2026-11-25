@@ -11,50 +11,188 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header><div class="wrap">
-  <a href="index.html" class="logo">Della<span>.dev</span></a>
-  <nav id="nav" aria-label="Menu utama"><a href="index.html" class="on" aria-current="page">Beranda</a><a href="tentang.html">Tentang</a><a href="pengalaman.html">Pengalaman</a><a href="proyek.html">Proyek</a><a href="sertifikat.html">Sertifikat</a><a href="kontak.html">Kontak</a></nav>
-  <div class="hdr-r"><button class="tbtn" id="tg" aria-label="Ganti tema">◐</button><button class="tbtn menu" id="mn" aria-label="Buka menu" aria-expanded="false">☰</button></div>
-</div></header>
-<main>
+<div class="top">
+  <a class="logo serif" href="#1" aria-label="Ke awal">Della<span>.dev</span></a>
+  <div class="top-r"><span class="count" aria-live="polite"><b id="cur">01</b> / <span id="tot">08</span></span><button class="round" id="tg" type="button" aria-label="Ganti tema"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button></div>
+</div>
 
-<div class="hero"><div class="wrap">
-  <div>
-    <span class="pill"><span class="dot"></span> Terbuka untuk program magang &amp; peluang karier</span>
-    <h1>Halo, saya <span class="grad">Della Eggy Puspita Dewi</span></h1>
-    <p class="lead">Fresh graduate S1 Teknologi Informasi (Cumlaude) yang membangun solusi digital — dari website e-commerce, aplikasi mobile Flutter, hingga desain UI/UX sistem pelayanan publik.</p>
-    <div class="cta">
-      <a class="btn p" href="proyek.html">Lihat Proyek →</a>
-      <a class="btn" href="sertifikat.html">Sertifikat</a>
-      <a class="btn" href="kontak.html">Hubungi Saya</a>
-    </div>
+<div class="deck" id="deck">
+  <div class="orb a"></div><div class="orb b"></div>
+  <div class="track" id="track">
+
+    <!-- 1 COVER -->
+    <section class="slide cover" data-title="Sampul">
+      <div class="big rv" aria-hidden="true">PORTOFOLIO</div>
+      <div class="figure rv" style="--i:1"><img src="assets/img/wisuda-2.webp" alt="Della Eggy Puspita Dewi dalam toga wisuda" width="836" height="1058"></div>
+      <div class="name rv" style="--i:3"><small>Halo, saya</small><h1>Della Eggy <em>Puspita Dewi</em></h1></div>
+      <div class="about rv" style="--i:4"><span class="pill"><i></i> Terbuka untuk magang &amp; karier</span><p>Fresh graduate S1 Teknologi Informasi (Cumlaude) — web, aplikasi mobile Flutter, dan UI/UX pelayanan publik.</p></div>
+    </section>
+
+    <!-- 2 PROFIL -->
+    <section class="slide" data-title="Profil">
+      <div class="inner split">
+        <div>
+          <p class="eyebrow rv">Profil</p>
+          <h2 class="rv" style="--i:1">Teknis, teliti, dan siap belajar.</h2>
+          <p class="lead first rv" style="--i:2">Lulusan Teknologi Informasi Universitas Muhammadiyah Purworejo dengan pengalaman langsung di lingkungan pemerintahan dan proyek digital untuk UMKM.</p>
+          <p class="lead rv" style="--i:3">Saya terbiasa bekerja dengan data yang menuntut ketelitian, berkomunikasi dengan masyarakat dan perangkat desa, lalu menerjemahkan kebutuhan mereka menjadi sistem yang mudah digunakan.</p>
+          <div class="stats">
+            <div class="card stat rv" style="--i:4"><b>3,68</b><small>IPK · Cumlaude</small></div>
+            <div class="card stat rv" style="--i:5"><b>2</b><small>Magang &amp; praktik</small></div>
+            <div class="card stat rv" style="--i:6"><b>5</b><small>Proyek digital</small></div>
+          </div>
+        </div>
+        <div class="ph rv" style="--i:2"><img src="assets/img/wisuda-1.webp" alt="Della Eggy Puspita Dewi" width="488" height="1001"></div>
+      </div>
+      <div class="ghost" aria-hidden="true">PROFIL</div>
+    </section>
+
+    <!-- 3 PENDIDIKAN -->
+    <section class="slide" data-title="Pendidikan">
+      <div class="inner split rev">
+        <div class="ph rv" style="--i:1"><img src="assets/img/wisuda-3.webp" alt="Della memegang map wisuda dengan selempang Cumlaude" width="454" height="1031"></div>
+        <div>
+          <p class="eyebrow rv">Pendidikan</p>
+          <h2 class="rv" style="--i:1">Latar belakang akademik</h2>
+          <div class="card edu-card rv" style="--i:2"><h3>S1 Teknologi Informasi</h3><div class="org">Universitas Muhammadiyah Purworejo · 2022 – 2026</div><ul><li>IPK 3,68, lulus dengan predikat Cumlaude.</li><li>Fakultas Teknik.</li></ul></div>
+          <div class="card edu-card rv" style="--i:3"><h3 style="font-size:1.05rem;font-family:inherit">Sertifikat &amp; pelatihan</h3><ul style="margin-top:8px"><li>TOEFL-Like, skor 400 (Jun 2025)</li><li>Soft Skill UMP Level 1–3 (2024–2025)</li><li>Kepanitiaan &amp; kegiatan kampus (2022–2023)</li></ul><p style="margin-top:10px"><button class="linkbtn" type="button" data-go="7">Lihat semua sertifikat →</button></p></div>
+        </div>
+      </div>
+      <div class="ghost" aria-hidden="true">KAMPUS</div>
+    </section>
+
+    <!-- 4 KETERAMPILAN -->
+    <section class="slide" data-title="Keterampilan">
+      <div class="inner">
+        <p class="eyebrow rv">Keterampilan</p>
+        <h2 class="rv" style="--i:1">Toolkit saya</h2>
+        <div class="sk-grid">
+          <div class="card sk rv" style="--i:2"><h3>Web &amp; Mobile</h3><div class="chips"><span class="chip">Web Development</span><span class="chip">Front-End</span><span class="chip">WordPress</span><span class="chip">WooCommerce</span><span class="chip">PHP</span><span class="chip">Flutter</span><span class="chip">Dart</span></div></div>
+          <div class="card sk rv" style="--i:3"><h3>Sistem &amp; Desain</h3><div class="chips"><span class="chip">IT System Analysis</span><span class="chip">UI/UX Design</span><span class="chip">Figma</span><span class="chip">UML</span><span class="chip">Prototyping</span><span class="chip">Database</span></div></div>
+          <div class="card sk wide rv" style="--i:4"><h3>Administrasi &amp; Pelayanan</h3><div class="chips"><span class="chip">Administrasi Perkantoran</span><span class="chip">Data Entry</span><span class="chip">Verifikasi Data</span><span class="chip">Data Analysis</span><span class="chip">Pelayanan Publik</span><span class="chip">Customer Service</span><span class="chip">Microsoft Office</span></div></div>
+        </div>
+      </div>
+      <div class="ghost" aria-hidden="true">SKILL</div>
+    </section>
+
+    <!-- 5 PENGALAMAN -->
+    <section class="slide" data-title="Pengalaman">
+      <div class="inner">
+        <p class="eyebrow rv">Pengalaman</p>
+        <h2 class="rv" style="--i:1">Magang &amp; pengalaman kerja</h2>
+        <div class="two">
+          <div class="card job rv" style="--i:2">
+            <div class="meta"><h3>Front Office (Magang)</h3><span class="when">1 – 30 Sep 2026</span></div>
+            <div class="org">Disdukcapil Kab. Purworejo</div>
+            <ul>
+              <li>Mengolah, memperbarui, dan memverifikasi data kependudukan seluruh desa di Kabupaten Purworejo.</li>
+              <li>Melayani perekaman KTP elektronik pemohon pemula dan mengelola kanal layanan online.</li>
+              <li>Memperbarui konten website resmi dan merancang sistem antrean berbasis web.</li>
+              <li>Pemateri sosialisasi Identitas Kependudukan Digital (IKD) di kantor desa dan host live streaming akun resmi Disdukcapil.</li>
+            </ul>
+            <p style="margin-top:10px"><button class="linkbtn" type="button" data-go="7">Lihat surat keterangan magang →</button></p>
+          </div>
+          <div class="card job rv" style="--i:3">
+            <div class="meta"><h3>IT System Analyst &amp; UI/UX Designer</h3><span class="when">Apr – Jul 2025</span></div>
+            <div class="org">Kantor Desa Gebang, Kab. Purworejo</div>
+            <ul>
+              <li>Menganalisis kebutuhan lewat observasi dan wawancara dengan Kepala Desa, Sekretaris Desa, dan Kasi Kesejahteraan.</li>
+              <li>Merancang sistem informasi alokasi bantuan sosial berbasis web, lengkap dengan pemodelan UML.</li>
+              <li>Membuat wireframe, mockup, dan prototipe interaktif di Figma, lalu mengevaluasinya dengan System Usability Scale (SUS).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="ghost" aria-hidden="true">KARIER</div>
+    </section>
+
+    <!-- 6 PROYEK -->
+    <section class="slide" data-title="Proyek">
+      <div class="inner">
+        <p class="eyebrow rv">Proyek</p>
+        <h2 class="rv" style="--i:1">Proyek pilihan</h2>
+        <div class="three">
+        <article class="card proj rv" style="--i:2"><span class="tag">E-Commerce · Feb 2025</span><h3>Website Mochi Yummy (UMKM Purworejo)</h3><p>Website e-commerce untuk penjualan produk: katalog, metode pembayaran, pengiriman, dan fitur komunikasi pelanggan.</p><div class="chips"><span class="chip">WordPress</span><span class="chip">WooCommerce</span></div></article>
+        <article class="card proj rv" style="--i:3"><span class="tag">Mobile App · 2026</span><h3>Fomood</h3><p>Platform untuk menemukan UMKM kuliner lokal di Purworejo: pencarian, filter, ulasan, peta lokasi, dan kontak pelaku usaha.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">PHP</span></div></article>
+        <article class="card proj rv" style="--i:4"><span class="tag">Mobile App · 2025</span><h3>Kalender Digital</h3><p>Aplikasi kalender mobile dengan tampilan interaktif serta pengelolaan jadwal dan agenda kegiatan.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span></div></article>
+        <article class="card proj rv" style="--i:5"><span class="tag">Sistem Informasi · 2025</span><h3>Alokasi Bantuan Sosial Desa</h3><p>Rancangan sistem web untuk pendataan, penilaian kriteria, seleksi penerima, pengaduan, dan monitoring bantuan sosial.</p><div class="chips"><span class="chip">UML</span><span class="chip">Figma</span><span class="chip">SUS</span></div></article>
+        <article class="card proj rv" style="--i:6"><span class="tag">Layanan Publik · 2026</span><h3>Sistem Antrean Web</h3><p>Sistem antrean berbasis web untuk Disdukcapil Purworejo demi pelayanan yang lebih tertib dan efisien.</p><div class="chips"><span class="chip">Web</span><span class="chip">Digitalisasi Layanan</span></div></article>
+        <a class="card proj rv" style="--i:7;display:flex;flex-direction:column;justify-content:center;align-items:flex-start" href="https://github.com/DELLAEGGYPD" target="_blank" rel="noopener"><span class="tag">GitHub</span><h3>Lihat semua proyek</h3><p>Kode dan repositori lengkap ada di GitHub.</p><span class="linkbtn">github.com/DELLAEGGYPD ↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 SERTIFIKAT -->
+    <section class="slide" data-title="Sertifikat">
+      <div class="inner narrow">
+        <p class="eyebrow rv">Sertifikat &amp; dokumen</p>
+        <h2 class="rv" style="--i:1;margin-bottom:16px">Klik untuk memperbesar</h2>
+        <div class="cert-grid">
+        <button class="cert rv" style="--i:2" type="button" data-full="assets/sertifikat/sertifikat-1.jpg" data-cap="TOEFL-Like (No. 169/TOEFL-Like/XVII/JULY/2025), 21 Juni 2025, total skor 400. Berlaku hingga 21 Juli 2027.">
+          <div class="thumb"><img src="assets/sertifikat/sertifikat-1.jpg" alt="TOEFL-Like · Skor 400" loading="lazy"></div>
+          <div class="cap">TOEFL-Like · Skor 400<small>Lembaga Bahasa UMP · Jun 2025</small></div>
+        </button>
+        <button class="cert rv" style="--i:3" type="button" data-full="assets/sertifikat/sertifikat-5.jpg" data-cap="Pelatihan Soft Skill 2025 Level 3, Universitas Muhammadiyah Purworejo, 12 Februari 2025, predikat A.">
+          <div class="thumb"><img src="assets/sertifikat/sertifikat-5.jpg" alt="Soft Skill 2025 · Level 3" loading="lazy"></div>
+          <div class="cap">Soft Skill 2025 · Level 3<small>UM Purworejo · Feb 2025 · Predikat A</small></div>
+        </button>
+        <button class="cert rv" style="--i:4" type="button" data-full="assets/sertifikat/sertifikat-7.jpg" data-cap="Pelatihan Softskill 2024 Level 2, Universitas Muhammadiyah Purworejo, 7 Februari 2024, predikat A.">
+          <div class="thumb"><img src="assets/sertifikat/sertifikat-7.jpg" alt="Softskill 2024 · Level 2" loading="lazy"></div>
+          <div class="cap">Softskill 2024 · Level 2<small>UM Purworejo · Feb 2024 · Predikat A</small></div>
+        </button>
+        <button class="cert rv" style="--i:5" type="button" data-full="assets/sertifikat/sertifikat-6.jpg" data-cap="Pelatihan Softskill 2024 Level 1, Universitas Muhammadiyah Purworejo, 7 Februari 2024, predikat A.">
+          <div class="thumb"><img src="assets/sertifikat/sertifikat-6.jpg" alt="Softskill 2024 · Level 1" loading="lazy"></div>
+          <div class="cap">Softskill 2024 · Level 1<small>UM Purworejo · Feb 2024 · Predikat A</small></div>
+        </button>
+        <button class="cert rv" style="--i:6" type="button" data-full="assets/sertifikat/sertifikat-4.jpg" data-cap="Panitia Malam Keakraban Prodi Teknologi Informasi UMP, tema “Grow Up With Technology”, Sleman, 19–20 Oktober 2023.">
+          <div class="thumb"><img src="assets/sertifikat/sertifikat-4.jpg" alt="Panitia · Malam Keakraban 2023" loading="lazy"></div>
+          <div class="cap">Panitia · Malam Keakraban 2023<small>Himatekno · Okt 2023</small></div>
+        </button>
+        <button class="cert rv" style="--i:7" type="button" data-full="assets/sertifikat/sertifikat-2.jpg" data-cap="Peserta Malam Keakraban Prodi Teknologi Informasi UMP, tema “Together Will Be Better”, Sleman, 21–22 Oktober 2022.">
+          <div class="thumb"><img src="assets/sertifikat/sertifikat-2.jpg" alt="Peserta · Malam Keakraban 2022" loading="lazy"></div>
+          <div class="cap">Peserta · Malam Keakraban 2022<small>Himatekno · Okt 2022</small></div>
+        </button>
+        <button class="cert rv" style="--i:8" type="button" data-full="assets/sertifikat/sertifikat-3.jpg" data-cap="Peserta Program Pengenalan Kehidupan Kampus Mahasiswa Baru (PPKKMB) T.A. 2022/2023, 19–21 September 2022.">
+          <div class="thumb"><img src="assets/sertifikat/sertifikat-3.jpg" alt="Peserta · PPKKMB 2022/2023" loading="lazy"></div>
+          <div class="cap">Peserta · PPKKMB 2022/2023<small>UM Purworejo · Sep 2022</small></div>
+        </button>
+        <button class="cert rv" style="--i:9" type="button" data-full="assets/sertifikat/surket-1.jpg" data-cap="Surat Keterangan Magang, Dinas Kependudukan dan Pencatatan Sipil Kab. Purworejo, 1–30 September 2026 (No. 400.14.5.4/2198/2026).">
+          <div class="thumb"><img src="assets/sertifikat/surket-1.jpg" alt="Surat Keterangan Magang" loading="lazy"></div>
+          <div class="cap">Surat Keterangan Magang<small>Disdukcapil Purworejo · Sep 2026</small></div>
+        </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 KONTAK -->
+    <section class="slide" data-title="Kontak">
+      <div class="inner split rev">
+        <div class="ph rv" style="--i:1"><img src="assets/img/wisuda-4.webp" alt="Della Eggy Puspita Dewi duduk dengan map wisuda" width="608" height="705"></div>
+        <div>
+          <p class="eyebrow rv">Kontak · Purworejo, Jawa Tengah</p>
+          <h2 class="big-h rv" style="--i:1">Mari<br>terhubung!</h2>
+          <p class="lead rv" style="--i:2">Saya siap berkontribusi dan belajar di program magang maupun posisi pemula. Silakan hubungi saya kapan saja.</p>
+          <div class="clist">
+            <a class="card wide rv" style="--i:3" href="mailto:dellaeggypuspitadewi@gmail.com"><h3>Email</h3><p>dellaeggypuspitadewi@gmail.com</p></a>
+            <a class="card rv" style="--i:4" href="tel:083821890806"><h3>Telepon</h3><p>083821890806</p></a>
+            <a class="card rv" style="--i:5" href="https://github.com/DELLAEGGYPD" target="_blank" rel="noopener"><h3>GitHub</h3><p>github.com/DELLAEGGYPD</p></a>
+          </div>
+          <div class="cta rv" style="--i:7"><a class="btn p" href="mailto:dellaeggypuspitadewi@gmail.com">Kirim email</a><button class="btn" type="button" data-go="1">↺ Kembali ke awal</button></div>
+        </div>
+      </div>
+    </section>
+
   </div>
-  <div class="photo rv"><img src="assets/img/foto.jpg" alt="Foto Della Eggy Puspita Dewi" width="900" height="1200"></div>
-</div></div>
+</div>
 
-<section><div class="wrap">
-  <div class="bento">
-    <div class="card c3 rv"><div class="stat grad">3,68<small>IPK · Cumlaude</small></div></div>
-    <div class="card c3 rv"><div class="stat">2<small>Pengalaman magang &amp; praktik</small></div></div>
-    <div class="card c3 rv"><div class="stat">5</div><small style="color:var(--muted);font-size:.85rem">Proyek digital</small></div>
-    <div class="card c3 rv"><div class="stat">8</div><small style="color:var(--muted);font-size:.85rem">Sertifikat &amp; dokumen</small></div>
-  </div>
-</div></section>
+<div class="bar">
+  <button class="round" id="prev" type="button" aria-label="Slide sebelumnya">‹</button>
+  <div class="dots" id="dots" role="tablist" aria-label="Navigasi slide"></div>
+  <button class="round" id="next" type="button" aria-label="Slide berikutnya">›</button>
+</div>
 
-<section><div class="wrap">
-  <p class="eyebrow rv">Jelajahi</p><h2 class="rv">Lebih lanjut tentang saya</h2>
-  <div class="bento">
-    <a class="card c4 rv" href="tentang.html"><p class="eyebrow">01</p><h3 style="margin:0 0 6px">Tentang</h3><p style="margin:0;color:var(--muted);font-size:.93rem">Profil singkat, pendidikan, dan keterampilan.</p></a>
-    <a class="card c4 rv" href="pengalaman.html"><p class="eyebrow">02</p><h3 style="margin:0 0 6px">Pengalaman</h3><p style="margin:0;color:var(--muted);font-size:.93rem">Magang di Disdukcapil Purworejo dan praktik di Desa Gebang.</p></a>
-    <a class="card c4 rv" href="proyek.html"><p class="eyebrow">03</p><h3 style="margin:0 0 6px">Proyek</h3><p style="margin:0;color:var(--muted);font-size:.93rem">Web, aplikasi mobile, dan desain sistem informasi.</p></a>
-    <a class="card c6 rv" href="sertifikat.html"><p class="eyebrow">04</p><h3 style="margin:0 0 6px">Sertifikat</h3><p style="margin:0;color:var(--muted);font-size:.93rem">TOEFL-Like, pelatihan soft skill, kepanitiaan, dan surat keterangan magang.</p></a>
-    <a class="card c6 rv" href="kontak.html"><p class="eyebrow">05</p><h3 style="margin:0 0 6px">Kontak</h3><p style="margin:0;color:var(--muted);font-size:.93rem">Email, telepon, dan GitHub.</p></a>
-  </div>
-</div></section>
+<div class="lb" id="lb" role="dialog" aria-label="Pratinjau"><button class="x" type="button" aria-label="Tutup">×</button><button class="pv" type="button" aria-label="Sebelumnya">‹</button><button class="nx" type="button" aria-label="Berikutnya">›</button><img alt=""><div class="cap"></div></div>
 
-</main>
-
-<footer><div class="wrap">© 2026 Della Eggy Puspita Dewi · Purworejo, Jawa Tengah</div></footer>
-<script src="js/main.js"></script>
+<script src="js/deck.js"></script>
 </body>
 </html>
